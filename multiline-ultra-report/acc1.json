@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "latest_token": "oaamjmahlmnadpbflmomoffb.AO-J1Ox6EMVJtXFSUWo1JvqRHEeE5cNE-MtQEw2v92B5FLq7n-PICCjiFKEACSAB2ghgEGokoYhpoQxQflohgeISwttHZ9vdXurNH8Iw3dWF1C99ZsLHew0fcwoN8Nj0Unxu_JMzuXLZ",
+  "products": [
+    "g1.30gb",
+    "g1.ai.pro"
+  ],
+  "offer_tokens": {
+    "g1.30gb": "AYrTWi7A6ZWgNbekiBRiwE96oBjEV2W+E/jefcI61Ev04wrWEfLDfqQ7+6EzGNnlZO89UAngOic+1uqKcoT2",
+    "g1.workspace_addon": "AYrTWi7A6ZWgNbekiBRiwE96oBjEV2W+E/jefcI61Ev04wrWEfLDfqQ7+6EzGNnlZO89UAngOic+1uqKcoT2",
+    "g1.ai.pro": "AYrTWi7A6ZWgNbekiBRiwE96oBjEV2W+E/jefcI61Ev04wrWEfLDfqQ7+6EzGNnlZO89UAngOic+1uqKcoT2"
+  },
+  "last_stage": "add-ultra",
+  "history": [
+    {
+      "stage": "initial",
+      "purchaseToken": "oeohjdbphnedobibfllejlmp.AO-J1OyuUtb2nWzTMCsbwr199XfqCY2FmE4g1kEk_falC8oM1zX3oGQpdh-McFT7mAmhtSFBVQ-1AUTJ41P7thIjr2euQx3c8j0d3OuxNFf3zcDq3mA1QqMtrfo_6TWp1rKB7SS-iztG",
+      "products": [
+        "g1.30gb",
+        "g1.workspace_addon"
+      ],
+      "purchaseTime": 1796314160266
+    },
+    {
+      "stage": "add-ultra",
+      "purchaseToken": "oaamjmahlmnadpbflmomoffb.AO-J1Ox6EMVJtXFSUWo1JvqRHEeE5cNE-MtQEw2v92B5FLq7n-PICCjiFKEACSAB2ghgEGokoYhpoQxQflohgeISwttHZ9vdXurNH8Iw3dWF1C99ZsLHew0fcwoN8Nj0Unxu_JMzuXLZ",
+      "products": [
+        "g1.30gb",
+        "g1.ai.pro"
+      ],
+      "purchaseTime": 1796315197856
+    }
+  ]
+}

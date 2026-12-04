@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "latest_token": "fohapnjjgcgkkdaphhffejcl.AO-J1OzyQRbwrcDtdIozAezTu4R7tQQT9yRd1qXWH1bbq4tmyOJfE72170BxkIMGbz0vO6aRmLIvKUDu3rtxkV3zAU7AeG9AyUdwZHwJ792OOei_ulkiLzIr5cxcf0I0MUCDBwcOFXzm",
+  "products": [
+    "g1.30gb",
+    "g1.workspace_addon"
+  ],
+  "offer_tokens": {
+    "g1.30gb": "AYrTWi7A6ZWgNbekiBRiwE96oBjEV2W+E/jefcI61Ev04wrWEfLDfqQ7+6EzGNnlZO89UAngOic+1uqKcoT2",
+    "g1.workspace_addon": "AYrTWi7A6ZWgNbekiBRiwE96oBjEV2W+E/jefcI61Ev04wrWEfLDfqQ7+6EzGNnlZO89UAngOic+1uqKcoT2"
+  },
+  "last_stage": "initial",
+  "history": [
+    {
+      "stage": "initial",
+      "purchaseToken": "fohapnjjgcgkkdaphhffejcl.AO-J1OzyQRbwrcDtdIozAezTu4R7tQQT9yRd1qXWH1bbq4tmyOJfE72170BxkIMGbz0vO6aRmLIvKUDu3rtxkV3zAU7AeG9AyUdwZHwJ792OOei_ulkiLzIr5cxcf0I0MUCDBwcOFXzm",
+      "products": [
+        "g1.30gb",
+        "g1.workspace_addon"
+      ],
+      "purchaseTime": 1796386042584
+    }
+  ]
+}

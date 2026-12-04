@@ -1,0 +1,5 @@
+{"timestamp_utc": "2026-12-04T13:36:01.888+00:00", "event": "launch_stage", "stage": "initial", "attempt_id": "93b58f1ca76d", "state_file": "hanleylisa40-[card redacted].json", "detail": "begin"}
+{"timestamp_utc": "2026-12-04T13:36:01.890+00:00", "event": "launch_stage", "stage": "initial", "attempt_id": "93b58f1ca76d", "state_file": "hanleylisa40-[card redacted].json", "items": 2, "detail": "params_built"}
+{"timestamp_utc": "2026-12-04T13:36:01.896+00:00", "event": "launch_stage", "stage": "initial", "attempt_id": "93b58f1ca76d", "state_file": "hanleylisa40-[card redacted].json", "detail": "activity_selected", "activity": "com.google.android.apps.subscriptions.red.main.MainActivity", "hasWindowFocus": true}
+{"timestamp_utc": "2026-12-04T13:36:01.912+00:00", "event": "launched", "stage": "initial", "attempt_id": "93b58f1ca76d", "state_file": "hanleylisa40-[card redacted].json", "code": 0, "debugMessage": ""}
+{"timestamp_utc": "2026-12-04T13:39:50.994+00:00", "event": "purchase_cb", "stage": "initial", "attempt_id": "93b58f1ca76d", "state_file": "hanleylisa40-[card redacted].json", "code": 0, "subResponseCode": 0, "debugMessage": ""}

@@ -1,0 +1,11 @@
+{
+  "device_http_proxy": {
+    "host": "172.20.10.4",
+    "port": 2088
+  },
+  "expected_exit": {
+    "ip": "216.36.111.213",
+    "country": "US",
+    "city": "Los Angeles"
+  }
+}

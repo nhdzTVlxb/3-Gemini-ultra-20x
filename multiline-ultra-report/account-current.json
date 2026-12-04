@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "latest_token": "idfdmgkjafebjglmdkjjphhe.AO-J1OxafuOqEC0sEjM8aHNPqw68rraFizulw7HJyAnNkrqL5Ye2Cqe2SIR0d_tf5bNz1CvS-5mN5wwEjxE3CaZcTgAZbyZ_TOEBC7BA8CcIIXxeTP6AuZru39pD73Ff5jnCsQziIf2z",
+  "products": [
+    "g1.ai.pro",
+    "g1.30gb"
+  ],
+  "offer_tokens": {
+    "g1.30gb": "AYrTWi7A6ZWgNbekiBRiwE96oBjEV2W+E/jefcI61Ev04wrWEfLDfqQ7+6EzGNnlZO89UAngOic+1uqKcoT2",
+    "g1.workspace_addon": "AYrTWi7A6ZWgNbekiBRiwE96oBjEV2W+E/jefcI61Ev04wrWEfLDfqQ7+6EzGNnlZO89UAngOic+1uqKcoT2",
+    "g1.ai.pro": "AYrTWi7A6ZWgNbekiBRiwE96oBjEV2W+E/jefcI61Ev04wrWEfLDfqQ7+6EzGNnlZO89UAngOic+1uqKcoT2"
+  },
+  "last_stage": "strip-base",
+  "history": [
+    {
+      "stage": "initial",
+      "purchaseToken": "hfjeedkjcacaeackgpddanbj.AO-J1Oydb3yuLOez_4AjlhuC9eg81h-tMJtwazqeFa9UOoRfu5I19ZSNGKXKTZuMjGWmtxvgYRM2kgrP6Zn-eAXgjC9fMjUiVhkCBPPH2Q-MxPj1GdwU05vsbcFWW4LniNfRQ40F5_Sa",
+      "products": [
+        "g1.30gb",
+        "g1.workspace_addon"
+      ],
+      "purchaseTime": 1796372344095
+    },
+    {
+      "stage": "add-ultra",
+      "purchaseToken": "piaedlpgelllnnljlfggbfpk.AO-J1OwiAJzqoEwCAAcKuSKsyiNXBx2S08q_q8HFelsgjP2GY3uJ6-vS5PXovjAIoo16SNO1tqre3YRWardZ_6lBm3EZzSGuNMw2SdiS418uvYu8zw2NnP-_I0BIRWApWe73trSsLWa1",
+      "products": [
+        "g1.30gb",
+        "g1.ai.pro"
+      ],
+      "purchaseTime": 1796373586488
+    },
+    {
+      "stage": "strip-base",
+      "purchaseToken": "idfdmgkjafebjglmdkjjphhe.AO-J1OxafuOqEC0sEjM8aHNPqw68rraFizulw7HJyAnNkrqL5Ye2Cqe2SIR0d_tf5bNz1CvS-5mN5wwEjxE3CaZcTgAZbyZ_TOEBC7BA8CcIIXxeTP6AuZru39pD73Ff5jnCsQziIf2z",
+      "products": [
+        "g1.ai.pro",
+        "g1.30gb"
+      ],
+      "purchaseTime": 1796374571693
+    }
+  ]
+}
